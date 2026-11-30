@@ -158,7 +158,7 @@ services:
       - "127.0.0.1:8183:8080"
 
   devlake-grafana:
-    image: apache/devlake-dashboard:v1.0.2
+    image: apache/devlake-dashboard:v1.0.3
     restart: unless-stopped
     depends_on:
       devlake-mysql: {condition: service_healthy}
