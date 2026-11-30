@@ -141,7 +141,7 @@ services:
       retries: 20
 
   devlake:
-    image: apache/devlake:v1.0.2
+    image: apache/devlake:v1.0.3
     restart: unless-stopped
     depends_on:
       devlake-mysql: {condition: service_healthy}
