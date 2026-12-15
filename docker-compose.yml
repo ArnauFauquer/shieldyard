@@ -178,7 +178,7 @@ services:
       - devlake-grafana:/var/lib/grafana
 
   devlake-ui:
-    image: apache/devlake-config-ui:v1.0.2
+    image: apache/devlake-config-ui:v1.0.3
     restart: unless-stopped
     depends_on: [devlake, devlake-grafana]
     environment:
